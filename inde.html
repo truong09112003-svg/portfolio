@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Nguyễn Văn A</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      line-height: 1.6; color: #333; background: #f9f9f9;
+    }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* Header */
+    header {
+      background: #fff; padding: 20px 40px;
+      display: flex; justify-content: space-between; align-items: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky; top: 0; z-index: 1000;
+    }
+    header .logo { font-weight: bold; font-size: 20px; color: #007bff; }
+    header nav ul { display: flex; gap: 20px; }
+    header nav ul li a:hover { color: #007bff; }
+
+    /* Hero */
+    .hero {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 80px 20px; background: #eef4ff;
+    }
+    .hero img {
+      width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: 36px; margin-bottom: 10px; }
+    .hero p { font-size: 18px; margin-bottom: 20px; }
+    .hero a {
+      display: inline-block; background: #007bff; color: #fff; padding: 10px 20px; border-radius: 25px;
+      transition: 0.3s;
+    }
+    .hero a:hover { background: #0056b3; }
+
+    /* Section */
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    section h2 { font-size: 28px; text-align: center; margin-bottom: 40px; color: #007bff; }
+
+    /* About */
+    .about { text-align: center; }
+    .about p { max-width: 700px; margin: auto; font-size: 18px; }
+
+    /* Projects */
+    .projects-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .project:hover { transform: translateY(-5px); }
+    .project img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+
+    /* Contact */
+    .contact form {
+      display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto;
+    }
+    .contact input, .contact textarea {
+      padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px;
+    }
+    .contact button {
+      background: #007bff; color: #fff; padding: 10px; border: none; border-radius: 5px;
+      cursor: pointer; transition: 0.3s;
+    }
+    .contact button:hover { background: #0056b3; }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 20px; background: #222; color: #fff; margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header nav ul { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">MyPortfolio</div>
+    <nav>
+      <ul>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="https://via.placeholder.com/150" alt="Avatar">
+    <h1>Nguyễn Văn A</h1>
+    <p>Lập trình viên Frontend | UI/UX Designer</p>
+    <a href="#projects">Xem dự án</a>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>Về tôi</h2>
+    <p>Tôi là một lập trình viên đam mê sáng tạo sản phẩm web đẹp và tối ưu trải nghiệm người dùng. 
+       Với nhiều dự án từ nhỏ đến lớn, tôi luôn hướng đến chất lượng và sự hoàn thiện.</p>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2>Dự án</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250" alt="Project 1">
+        <h3>Dự án 1</h3>
+        <p>Mô tả ngắn gọn dự án số 1.</p>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250" alt="Project 2">
+        <h3>Dự án 2</h3>
+        <p>Mô tả ngắn gọn dự án số 2.</p>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250" alt="Project 3">
+        <h3>Dự án 3</h3>
+        <p>Mô tả ngắn gọn dự án số 3.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Liên hệ</h2>
+    <form>
+      <input type="text" placeholder="Họ và tên" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="5" placeholder="Tin nhắn..." required></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Nguyễn Văn A. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
